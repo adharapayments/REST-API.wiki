@@ -10,4 +10,3 @@ Welcome to Adharas's ACT REST-API Reference wiki
 [7. Historical prices](https://github.com/adharapayments/REST-API/wiki/7.-Historical-Prices)      
 [8. Indicators](https://github.com/adharapayments/REST-API/wiki/8.-Indicators)      
 
-[Addendum 1: REST API Generic considerations](https://github.com/adharapayments/REST-API/wiki/Addendum-1:-REST-API-Generic-considerations) 
